@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sick of Sickle | Coming Soon</title>
+    <style>
+        /* BRANDING COLORS */
+        :root {
+            --blood-red: #b91c1c; 
+            --charcoal: #1f2937;
+            --off-white: #f9fafb;
+        }
+
+        body {
+            background-color: var(--off-white);
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--charcoal);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* THE SOS LOGO AREA */
+        h1 {
+            font-size: 5rem;
+            margin: 0;
+            line-height: 1;
+            letter-spacing: -2px;
+            font-weight: 800;
+        }
+
+        .red-text {
+            color: var(--blood-red);
+        }
+
+        /* THE MORSE CODE / DECORATION */
+        .morse {
+            font-size: 2rem;
+            margin: 20px 0;
+            color: var(--blood-red);
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            line-height: 1.6;
+            margin-top: 0;
+            color: #4b5563;
+        }
+
+        /* A SUBTLE PULSE ANIMATION FOR THE 'O' */
+        .pulse {
+            display: inline-block;
+            animation: heartbeat 2s infinite;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            5% { transform: scale(1.1); }
+            10% { transform: scale(1); }
+            15% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            100% { transform: scale(1); }
+        }
+
+        .footer {
+            margin-top: 50px;
+            font-size: 0.9rem;
+            color: #9ca3af;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>
+        S<span class="red-text pulse">.</span>O<span class="red-text pulse">.</span>S
+    </h1>
+
+    <div class="morse">Sick Of Sickle</div>
+
+    <p>
+        The unvarnished story of life with Sickle Cell Disease.<br>
+        <strong>New site launching soon.</strong>
+    </p>
+
+    <div class="footer">
+        &copy; 2024 SickOfSickle.com
+    </div>
+
+</body>
+</html>
